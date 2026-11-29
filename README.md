@@ -4,6 +4,11 @@
 
 <h1 align="center">AnimIT</h1>
 
+> [!WARNING]
+> **AnimIT is no longer maintained.** I won't be updating it anymore. The last version is **2.1.0**.
+> You can still download and use it, and you're free to fork it under the MIT license, but I won't fix bugs or answer issues.
+
+
 <p align="center">
   <b>Splice, edit and save moves for WWE SmackDown vs. Raw 2011 (PC port) — and port moves from<br>
   WWE SmackDown! Here Comes the Pain, WWE 2K26 and AEW Fight Forever.</b>
